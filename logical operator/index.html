@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logical Operator Selector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Logic Selector</h2>
+        
+        <div class="controls">
+            <select id="boolA">
+                <option value="true">True</option>
+                <option value="false">False</option>
+            </select>
+
+            <select id="operator">
+                <option value="AND">AND (&&)</option>
+                <option value="OR">OR (||)</option>
+                <option value="NOT">NOT (!)</option>
+            </select>
+
+            <select id="boolB">
+                <option value="true">True</option>
+                <option value="false">False</option>
+            </select>
+        </div>
+
+        <button onclick="calculateLogic()">Execute Logic</button>
+        <div id="result">Result will appear here...</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
